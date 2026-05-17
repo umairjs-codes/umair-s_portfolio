@@ -11,7 +11,7 @@ image: "/projects/dr-crop-ai.png",
 description:
 "AI powered crop disease detection using CNN and Flask that helps farmers identify plant diseases early.",
 tech: ["Python","CNN","Flask","Machine Learning"],
-github: "https://github.com/yourusername/dr-crop-ai",
+github: "https://github.com/umairjs-codes/Plant-disease-detection.git",
 demo: "#"
 },
 
@@ -20,8 +20,8 @@ title: "Ambient Email Assistant",
 image: "/projects/email-assistant.png",
 description:
 "Autonomous AI agent that triages and responds to emails using LangGraph workflows and Google Gemini.",
-tech: ["LangGraph","AI Agents","Gemini","Automation"],
-github: "https://github.com/yourusername/email-assistant",
+tech: ["LangGraph","Python","Gemini","NLP + Vector Search"],
+github: "https://github.com/springboardmentor74219x/infosys-langgraph-email-assistant-group2.git",
 demo: "#"
 },
 
@@ -31,17 +31,26 @@ image: "/projects/movie-fan-page.png",
 description:
 "Interactive movie fan website with character bios, quotes, quizzes, and trailer integration.",
 tech: ["HTML","CSS","JavaScript"],
-github: "https://github.com/yourusername/movie-fan-page",
+github: "https://github.com/umairjs-codes/Moviefan-page.git",
 demo: "#"
 },
 
 {
-title: "Cricket Legends Hub",
-image: "/projects/cricket-legends.png",
+title: "Document Q&A Assistant",
+image: "/projects/document-qa-assistant.png",
 description:
-"Responsive web app showcasing cricket legends with statistics, achievements and interactive UI.",
-tech: ["JavaScript","UI Design","Responsive"],
-github: "https://github.com/yourusername/cricket-legends",
+"AI-powered question answering system for PDFs, audio, and video files using Groq API.",
+tech: ["React","FastAPI(Python)","Groq API (LLM & Whisper)", "Tailwind CSS", "Zustand (State management)" ],
+github: "https://github.com/umairjs-codes/document-qa-assistant.git",
+demo: "#"
+},
+{
+title: "HCP CRM — AI-First CRM for Life Sciences",
+image: "/projects/hcp-crm.png",
+description:
+"An AI-powered Customer Relationship Management system for pharmaceutical field representatives to log and manage interactions with Healthcare Professionals (HCPs).",
+tech: ["React","FastAPI(Python)","Groq API (LLM & Whisper)", "LangGraph", "PostgreSQL (SQLAlchemy ORM)" ],
+github: "https://github.com/umairjs-codes/hcp-crm.git",
 demo: "#"
 }
 
